@@ -1,0 +1,225 @@
+{
+  "instance_id": "inst_0005",
+  "shifts": [
+    {
+      "courier_id": 843,
+      "start": 12,
+      "end": 19
+    },
+    {
+      "courier_id": 240,
+      "start": 12,
+      "end": 19
+    },
+    {
+      "courier_id": 749,
+      "start": 19,
+      "end": 24
+    },
+    {
+      "courier_id": 812,
+      "start": 9,
+      "end": 15
+    },
+    {
+      "courier_id": 173,
+      "start": 10,
+      "end": 17
+    },
+    {
+      "courier_id": 377,
+      "start": 13,
+      "end": 20
+    },
+    {
+      "courier_id": 652,
+      "start": 13,
+      "end": 17
+    },
+    {
+      "courier_id": 679,
+      "start": 8,
+      "end": 12
+    },
+    {
+      "courier_id": 746,
+      "start": 12,
+      "end": 21
+    },
+    {
+      "courier_id": 141,
+      "start": 17,
+      "end": 23
+    },
+    {
+      "courier_id": 719,
+      "start": 9,
+      "end": 13
+    },
+    {
+      "courier_id": 408,
+      "start": 19,
+      "end": 23
+    },
+    {
+      "courier_id": 829,
+      "start": 8,
+      "end": 12
+    },
+    {
+      "courier_id": 477,
+      "start": 10,
+      "end": 20
+    },
+    {
+      "courier_id": 846,
+      "start": 8,
+      "end": 14
+    },
+    {
+      "courier_id": 367,
+      "start": 8,
+      "end": 15
+    },
+    {
+      "courier_id": 638,
+      "start": 15,
+      "end": 24
+    },
+    {
+      "courier_id": 515,
+      "start": 13,
+      "end": 18
+    },
+    {
+      "courier_id": 347,
+      "start": 16,
+      "end": 22
+    },
+    {
+      "courier_id": 382,
+      "start": 14,
+      "end": 24
+    },
+    {
+      "courier_id": 259,
+      "start": 9,
+      "end": 18
+    },
+    {
+      "courier_id": 650,
+      "start": 18,
+      "end": 23
+    },
+    {
+      "courier_id": 254,
+      "start": 13,
+      "end": 21
+    },
+    {
+      "courier_id": 352,
+      "start": 7,
+      "end": 16
+    },
+    {
+      "courier_id": 748,
+      "start": 8,
+      "end": 12
+    },
+    {
+      "courier_id": 648,
+      "start": 14,
+      "end": 22
+    },
+    {
+      "courier_id": 394,
+      "start": 20,
+      "end": 24
+    },
+    {
+      "courier_id": 847,
+      "start": 7,
+      "end": 19
+    },
+    {
+      "courier_id": 556,
+      "start": 18,
+      "end": 22
+    },
+    {
+      "courier_id": 426,
+      "start": 19,
+      "end": 24
+    },
+    {
+      "courier_id": 114,
+      "start": 17,
+      "end": 24
+    },
+    {
+      "courier_id": 463,
+      "start": 10,
+      "end": 13
+    },
+    {
+      "courier_id": 303,
+      "start": 18,
+      "end": 23
+    },
+    {
+      "courier_id": 156,
+      "start": 7,
+      "end": 14
+    },
+    {
+      "courier_id": 212,
+      "start": 17,
+      "end": 24
+    },
+    {
+      "courier_id": 654,
+      "start": 7,
+      "end": 13
+    },
+    {
+      "courier_id": 465,
+      "start": 9,
+      "end": 18
+    },
+    {
+      "courier_id": 434,
+      "start": 11,
+      "end": 16
+    },
+    {
+      "courier_id": 110,
+      "start": 8,
+      "end": 17
+    },
+    {
+      "courier_id": 226,
+      "start": 15,
+      "end": 21
+    },
+    {
+      "courier_id": 438,
+      "start": 17,
+      "end": 22
+    },
+    {
+      "courier_id": 517,
+      "start": 16,
+      "end": 24
+    },
+    {
+      "courier_id": 333,
+      "start": 11,
+      "end": 19
+    },
+    {
+      "courier_id": 336,
+      "start": 7,
+      "end": 15
+    }
+  ]
+}

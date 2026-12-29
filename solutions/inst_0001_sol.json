@@ -1,0 +1,180 @@
+{
+  "instance_id": "inst_0001",
+  "shifts": [
+    {
+      "courier_id": 349,
+      "start": 17,
+      "end": 22
+    },
+    {
+      "courier_id": 430,
+      "start": 19,
+      "end": 24
+    },
+    {
+      "courier_id": 111,
+      "start": 10,
+      "end": 15
+    },
+    {
+      "courier_id": 263,
+      "start": 7,
+      "end": 15
+    },
+    {
+      "courier_id": 172,
+      "start": 16,
+      "end": 23
+    },
+    {
+      "courier_id": 690,
+      "start": 16,
+      "end": 24
+    },
+    {
+      "courier_id": 606,
+      "start": 7,
+      "end": 14
+    },
+    {
+      "courier_id": 191,
+      "start": 11,
+      "end": 16
+    },
+    {
+      "courier_id": 545,
+      "start": 11,
+      "end": 15
+    },
+    {
+      "courier_id": 474,
+      "start": 13,
+      "end": 21
+    },
+    {
+      "courier_id": 468,
+      "start": 10,
+      "end": 13
+    },
+    {
+      "courier_id": 468,
+      "start": 17,
+      "end": 21
+    },
+    {
+      "courier_id": 620,
+      "start": 12,
+      "end": 20
+    },
+    {
+      "courier_id": 493,
+      "start": 15,
+      "end": 23
+    },
+    {
+      "courier_id": 524,
+      "start": 15,
+      "end": 23
+    },
+    {
+      "courier_id": 195,
+      "start": 17,
+      "end": 22
+    },
+    {
+      "courier_id": 693,
+      "start": 16,
+      "end": 24
+    },
+    {
+      "courier_id": 392,
+      "start": 16,
+      "end": 24
+    },
+    {
+      "courier_id": 571,
+      "start": 18,
+      "end": 22
+    },
+    {
+      "courier_id": 568,
+      "start": 14,
+      "end": 22
+    },
+    {
+      "courier_id": 339,
+      "start": 7,
+      "end": 14
+    },
+    {
+      "courier_id": 267,
+      "start": 16,
+      "end": 24
+    },
+    {
+      "courier_id": 105,
+      "start": 18,
+      "end": 24
+    },
+    {
+      "courier_id": 233,
+      "start": 7,
+      "end": 13
+    },
+    {
+      "courier_id": 579,
+      "start": 8,
+      "end": 16
+    },
+    {
+      "courier_id": 414,
+      "start": 8,
+      "end": 13
+    },
+    {
+      "courier_id": 414,
+      "start": 18,
+      "end": 22
+    },
+    {
+      "courier_id": 235,
+      "start": 12,
+      "end": 16
+    },
+    {
+      "courier_id": 452,
+      "start": 11,
+      "end": 23
+    },
+    {
+      "courier_id": 440,
+      "start": 9,
+      "end": 17
+    },
+    {
+      "courier_id": 434,
+      "start": 9,
+      "end": 17
+    },
+    {
+      "courier_id": 333,
+      "start": 13,
+      "end": 21
+    },
+    {
+      "courier_id": 250,
+      "start": 17,
+      "end": 24
+    },
+    {
+      "courier_id": 158,
+      "start": 7,
+      "end": 16
+    },
+    {
+      "courier_id": 315,
+      "start": 7,
+      "end": 14
+    }
+  ]
+}

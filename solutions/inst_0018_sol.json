@@ -1,0 +1,10 @@
+{
+  "instance_id": "inst_0018",
+  "shifts": [
+    {
+      "courier_id": 2,
+      "start": 10,
+      "end": 18
+    }
+  ]
+}

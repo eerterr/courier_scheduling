@@ -1,0 +1,25 @@
+{
+  "instance_id": "inst_0014",
+  "shifts": [
+    {
+      "courier_id": 17,
+      "start": 14,
+      "end": 18
+    },
+    {
+      "courier_id": 23,
+      "start": 10,
+      "end": 16
+    },
+    {
+      "courier_id": 42,
+      "start": 8,
+      "end": 11
+    },
+    {
+      "courier_id": 42,
+      "start": 13,
+      "end": 17
+    }
+  ]
+}
